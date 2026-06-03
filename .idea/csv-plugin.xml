@@ -10,6 +10,20 @@
             </Attribute>
           </value>
         </entry>
+        <entry key="$PROJECT_DIR$/borderlands/csv/WeaponParts.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/borderlands/csv/LootRules.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
         <entry key="/borderlands/csv/WeaponParts.csv">
           <value>
             <Attribute>

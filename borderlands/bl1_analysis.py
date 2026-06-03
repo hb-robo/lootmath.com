@@ -59,15 +59,12 @@ def parse_xml(path, incl_knoxx=True):
     df2 = df.loc[~df['PartType'].isin(['Bullet'])]
 
     weap_type = []
-    part_names = []
 
     for rowname in list(df2.index):
         split_name = rowname.split('.')
         weap_type.append(split_name[0].replace('gd_weap_', ''))
-        part_names.append(split_name[2])
 
     df2['LootCategory'] = weap_type
-    df2.index = part_names
 
     cols = list(df2)
     cols.insert(0, cols.pop(cols.index('LootCategory')))
@@ -241,10 +238,9 @@ def parse_rules(xml_file, g_df):
 
 
 if __name__ == "__main__":
-    g_df = parse_xml('xml/WeaponParts.xml', incl_knoxx=False)
-    s_df = parse_xml('xml/ShieldParts.xml', incl_knoxx=False)
+    g_df = parse_xml('xml/WeaponParts.xml', incl_knoxx=True)
+    s_df = parse_xml('xml/ShieldParts.xml', incl_knoxx=True)
 
     #guns = generate(g_df)
-    #shields = generate(s_df)
+    shields = generate(s_df)
     parse_rules('xml/WeaponRules.xml', g_df)
-    #identify_parts()
